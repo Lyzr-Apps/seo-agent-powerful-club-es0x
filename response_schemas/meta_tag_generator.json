@@ -1,0 +1,22 @@
+{
+  "agent_name": "Meta Tag Generator Agent",
+  "agent_id": "699aded932558c5716f1d52d",
+  "description": "Generates SEO-optimized meta titles (60 chars or less) and meta descriptions (160 chars or less) for each audited page, incorporating target keywords naturally while maximizing CTR appeal",
+  "agent_type": "json",
+  "accessor": "result",
+  "response_schema": {
+    "meta_tags": [
+      {
+        "page_url": "string",
+        "current_title": "string",
+        "optimized_title": "string",
+        "title_length": "number",
+        "current_description": "string",
+        "optimized_description": "string",
+        "description_length": "number",
+        "keywords_included": ["string"]
+      }
+    ],
+    "summary": "string"
+  }
+}

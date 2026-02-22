@@ -1,0 +1,194 @@
+{
+  "agent_name": "SEO Audit Coordinator",
+  "agent_id": "699adef54dcab70276dd3cce",
+  "description": "Coordinates all sub-agents, routes the website URL and target keywords to each specialist, and aggregates their outputs into a unified SEO audit report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "audit_summary": {
+      "overall_score": "number",
+      "content_score": "number",
+      "keywords_score": "number",
+      "meta_tags_score": "number",
+      "linking_score": "number",
+      "url_audited": "string",
+      "pages_analyzed": "number",
+      "summary": "string"
+    },
+    "content_analysis": {
+      "content_scores": [
+        {
+          "page_url": "string",
+          "overall_score": "number",
+          "heading_structure_score": "number",
+          "keyword_density_score": "number",
+          "content_length_score": "number",
+          "readability_score": "number",
+          "image_alt_score": "number",
+          "issues": [
+            {
+              "type": "string",
+              "severity": "string",
+              "description": "string",
+              "recommendation": "string"
+            }
+          ],
+          "recommendations": [
+            "string"
+          ]
+        }
+      ],
+      "summary": "string"
+    },
+    "keyword_research": {
+      "keyword_opportunities": [
+        {
+          "keyword": "string",
+          "search_intent": "string",
+          "difficulty": "string",
+          "relevance_score": "number",
+          "current_coverage": "string",
+          "recommendation": "string"
+        }
+      ],
+      "keyword_gaps": [
+        "string"
+      ],
+      "summary": "string"
+    },
+    "meta_tags": {
+      "meta_tags": [
+        {
+          "page_url": "string",
+          "current_title": "string",
+          "optimized_title": "string",
+          "title_length": "number",
+          "current_description": "string",
+          "optimized_description": "string",
+          "description_length": "number",
+          "keywords_included": [
+            "string"
+          ]
+        }
+      ],
+      "summary": "string"
+    },
+    "internal_linking": {
+      "link_suggestions": [
+        {
+          "source_page": "string",
+          "target_page": "string",
+          "anchor_text": "string",
+          "context": "string",
+          "priority": "string"
+        }
+      ],
+      "orphan_pages": [
+        "string"
+      ],
+      "topical_clusters": [
+        {
+          "cluster_name": "string",
+          "pages": [
+            "string"
+          ]
+        }
+      ],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "audit_summary": {
+      "overall_score": 0,
+      "content_score": 0,
+      "keywords_score": 0,
+      "meta_tags_score": 0,
+      "linking_score": 0,
+      "url_audited": "sample string",
+      "pages_analyzed": 0,
+      "summary": "sample string"
+    },
+    "content_analysis": {
+      "content_scores": [
+        {
+          "page_url": "sample string",
+          "overall_score": 0,
+          "heading_structure_score": 0,
+          "keyword_density_score": 0,
+          "content_length_score": 0,
+          "readability_score": 0,
+          "image_alt_score": 0,
+          "issues": [
+            {
+              "type": "sample string",
+              "severity": "sample string",
+              "description": "sample string",
+              "recommendation": "sample string"
+            }
+          ],
+          "recommendations": [
+            "sample string"
+          ]
+        }
+      ],
+      "summary": "sample string"
+    },
+    "keyword_research": {
+      "keyword_opportunities": [
+        {
+          "keyword": "sample string",
+          "search_intent": "sample string",
+          "difficulty": "sample string",
+          "relevance_score": 0,
+          "current_coverage": "sample string",
+          "recommendation": "sample string"
+        }
+      ],
+      "keyword_gaps": [
+        "sample string"
+      ],
+      "summary": "sample string"
+    },
+    "meta_tags": {
+      "meta_tags": [
+        {
+          "page_url": "sample string",
+          "current_title": "sample string",
+          "optimized_title": "sample string",
+          "title_length": 0,
+          "current_description": "sample string",
+          "optimized_description": "sample string",
+          "description_length": 0,
+          "keywords_included": [
+            "sample string"
+          ]
+        }
+      ],
+      "summary": "sample string"
+    },
+    "internal_linking": {
+      "link_suggestions": [
+        {
+          "source_page": "sample string",
+          "target_page": "sample string",
+          "anchor_text": "sample string",
+          "context": "sample string",
+          "priority": "sample string"
+        }
+      ],
+      "orphan_pages": [
+        "sample string"
+      ],
+      "topical_clusters": [
+        {
+          "cluster_name": "sample string",
+          "pages": [
+            "sample string"
+          ]
+        }
+      ],
+      "summary": "sample string"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "seo_audit_coordinator": {
+      "agent_id": "699adef54dcab70276dd3cce",
+      "type": "manager"
+    },
+    "content_analyzer": {
+      "agent_id": "699aded832558c5716f1d52b",
+      "type": "sub-agent"
+    },
+    "keyword_research": {
+      "agent_id": "699aded86d8e07bd9c6d1078",
+      "type": "sub-agent"
+    },
+    "meta_tag_generator": {
+      "agent_id": "699aded932558c5716f1d52d",
+      "type": "sub-agent"
+    },
+    "internal_linking": {
+      "agent_id": "699aded981cd1b955343e58e",
+      "type": "sub-agent"
+    }
+  }
+}

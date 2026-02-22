@@ -1,0 +1,90 @@
+{
+  "agent_name": "SEO Audit Coordinator",
+  "agent_id": "699adef54dcab70276dd3cce",
+  "description": "Coordinates all sub-agents, routes the website URL and target keywords to each specialist, and aggregates their outputs into a unified SEO audit report",
+  "agent_type": "json",
+  "accessor": "result",
+  "response_schema": {
+    "audit_summary": {
+      "overall_score": "number",
+      "content_score": "number",
+      "keywords_score": "number",
+      "meta_tags_score": "number",
+      "linking_score": "number",
+      "url_audited": "string",
+      "pages_analyzed": "number",
+      "summary": "string"
+    },
+    "content_analysis": {
+      "content_scores": [
+        {
+          "page_url": "string",
+          "overall_score": "number",
+          "heading_structure_score": "number",
+          "keyword_density_score": "number",
+          "content_length_score": "number",
+          "readability_score": "number",
+          "image_alt_score": "number",
+          "issues": [
+            {
+              "type": "string",
+              "severity": "string",
+              "description": "string",
+              "recommendation": "string"
+            }
+          ],
+          "recommendations": ["string"]
+        }
+      ],
+      "summary": "string"
+    },
+    "keyword_research": {
+      "keyword_opportunities": [
+        {
+          "keyword": "string",
+          "search_intent": "string",
+          "difficulty": "string",
+          "relevance_score": "number",
+          "current_coverage": "string",
+          "recommendation": "string"
+        }
+      ],
+      "keyword_gaps": ["string"],
+      "summary": "string"
+    },
+    "meta_tags": {
+      "meta_tags": [
+        {
+          "page_url": "string",
+          "current_title": "string",
+          "optimized_title": "string",
+          "title_length": "number",
+          "current_description": "string",
+          "optimized_description": "string",
+          "description_length": "number",
+          "keywords_included": ["string"]
+        }
+      ],
+      "summary": "string"
+    },
+    "internal_linking": {
+      "link_suggestions": [
+        {
+          "source_page": "string",
+          "target_page": "string",
+          "anchor_text": "string",
+          "context": "string",
+          "priority": "string"
+        }
+      ],
+      "orphan_pages": ["string"],
+      "topical_clusters": [
+        {
+          "cluster_name": "string",
+          "pages": ["string"]
+        }
+      ],
+      "summary": "string"
+    }
+  }
+}

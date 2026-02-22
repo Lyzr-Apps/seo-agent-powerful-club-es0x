@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Website URL & Keywords",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "SEO Audit Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "699adef54dcab70276dd3cce"
+    },
+    {
+      "id": "content_analyzer",
+      "type": "Agent",
+      "label": "Content Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699aded832558c5716f1d52b"
+    },
+    {
+      "id": "keyword_research",
+      "type": "Agent",
+      "label": "Keyword Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699aded86d8e07bd9c6d1078"
+    },
+    {
+      "id": "meta_tag_generator",
+      "type": "Agent",
+      "label": "Meta Tag Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699aded932558c5716f1d52d"
+    },
+    {
+      "id": "internal_linking",
+      "type": "Agent",
+      "label": "Internal Linking Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699aded981cd1b955343e58e"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "SEO Audit Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "content_analyzer" },
+    { "source": "manager_agent", "target": "keyword_research" },
+    { "source": "manager_agent", "target": "meta_tag_generator" },
+    { "source": "manager_agent", "target": "internal_linking" },
+    { "source": "content_analyzer", "target": "output_node" },
+    { "source": "keyword_research", "target": "output_node" },
+    { "source": "meta_tag_generator", "target": "output_node" },
+    { "source": "internal_linking", "target": "output_node" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "agent_name": "Internal Linking Agent",
+  "agent_id": "699aded981cd1b955343e58e",
+  "description": "Analyzes page content and site structure to recommend internal linking opportunities -- identifies orphan pages, suggests anchor text, and maps topical clusters for link placement",
+  "agent_type": "json",
+  "accessor": "result",
+  "response_schema": {
+    "link_suggestions": [
+      {
+        "source_page": "string",
+        "target_page": "string",
+        "anchor_text": "string",
+        "context": "string",
+        "priority": "string"
+      }
+    ],
+    "orphan_pages": ["string"],
+    "topical_clusters": [
+      {
+        "cluster_name": "string",
+        "pages": ["string"]
+      }
+    ],
+    "summary": "string"
+  }
+}

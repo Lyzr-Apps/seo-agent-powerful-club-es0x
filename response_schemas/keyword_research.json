@@ -1,0 +1,21 @@
+{
+  "agent_name": "Keyword Research Agent",
+  "agent_id": "699aded86d8e07bd9c6d1078",
+  "description": "Identifies keyword opportunities by analyzing search trends, competitor terms, related queries, and search intent -- surfaces gaps between current content and high-value terms",
+  "agent_type": "json",
+  "accessor": "result",
+  "response_schema": {
+    "keyword_opportunities": [
+      {
+        "keyword": "string",
+        "search_intent": "string",
+        "difficulty": "string",
+        "relevance_score": "number",
+        "current_coverage": "string",
+        "recommendation": "string"
+      }
+    ],
+    "keyword_gaps": ["string"],
+    "summary": "string"
+  }
+}

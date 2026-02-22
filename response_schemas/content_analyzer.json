@@ -1,0 +1,30 @@
+{
+  "agent_name": "Content Analyzer Agent",
+  "agent_id": "699aded832558c5716f1d52b",
+  "description": "Evaluates on-page content for SEO best practices including heading structure, keyword density, content length, readability, image alt tags, and overall content quality scoring",
+  "agent_type": "json",
+  "accessor": "result",
+  "response_schema": {
+    "content_scores": [
+      {
+        "page_url": "string",
+        "overall_score": "number",
+        "heading_structure_score": "number",
+        "keyword_density_score": "number",
+        "content_length_score": "number",
+        "readability_score": "number",
+        "image_alt_score": "number",
+        "issues": [
+          {
+            "type": "string",
+            "severity": "string",
+            "description": "string",
+            "recommendation": "string"
+          }
+        ],
+        "recommendations": ["string"]
+      }
+    ],
+    "summary": "string"
+  }
+}
